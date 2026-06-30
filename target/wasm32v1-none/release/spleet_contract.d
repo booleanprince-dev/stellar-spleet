@@ -1,0 +1,1 @@
+/Users/booleanprince/SPOLUNA/hackathons/stellar/repo/stellar-spleet/target/wasm32v1-none/release/spleet_contract.wasm: /Users/booleanprince/SPOLUNA/hackathons/stellar/repo/stellar-spleet/contracts/spleet-rules/src/lib.rs /Users/booleanprince/SPOLUNA/hackathons/stellar/repo/stellar-spleet/contracts/spleet-rules/src/test.rs

@@ -1,0 +1,7 @@
+/Users/booleanprince/SPOLUNA/hackathons/stellar/repo/stellar-spleet/target/debug/deps/rustc_version-4714086f3cce3314.d: /Users/booleanprince/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rustc_version-0.4.1/src/lib.rs
+
+/Users/booleanprince/SPOLUNA/hackathons/stellar/repo/stellar-spleet/target/debug/deps/librustc_version-4714086f3cce3314.rlib: /Users/booleanprince/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rustc_version-0.4.1/src/lib.rs
+
+/Users/booleanprince/SPOLUNA/hackathons/stellar/repo/stellar-spleet/target/debug/deps/librustc_version-4714086f3cce3314.rmeta: /Users/booleanprince/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rustc_version-0.4.1/src/lib.rs
+
+/Users/booleanprince/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rustc_version-0.4.1/src/lib.rs:
